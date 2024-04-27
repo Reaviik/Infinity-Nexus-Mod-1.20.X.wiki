@@ -2,8 +2,8 @@
 
 ///////////////////////////--  EM CONSTRUÇÃO  --////////////////////////////
 
-
- <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48">[Gerador](https://imgur.com/JawGhIY.png)</img>
+<h2 class="heading-element">Máquinas</h2>
+ <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48">Gerador</img>
 
  <img src= "https://imgur.com/8aEwnHP.png" alt="Press" width="48" height="48">Prença</img>
 
