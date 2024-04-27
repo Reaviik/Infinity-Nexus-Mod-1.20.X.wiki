@@ -1,9 +1,9 @@
-Bem vindo a Wiki do Infinity Nexus Mod 1.20.1!
+<h1 class="heading-element">Bem vindo a Wiki do Infinity Nexus Mod 1.20.1!</h1>
 
 ///////////////////////////--  EM CONSTRUÇÃO  --////////////////////////////
-<li>
 
- <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48">Gerador</img>
+
+ <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48">[Gerador](https://imgur.com/JawGhIY.png)</img>
 
  <img src= "https://imgur.com/8aEwnHP.png" alt="Press" width="48" height="48">Prença</img>
 
@@ -35,7 +35,6 @@ Bem vindo a Wiki do Infinity Nexus Mod 1.20.1!
  <img src= "https://imgur.com/rconids.png" alt="Advanced Solar Pane" width="48" height="48">Painel Solar Avançado</img>
 </li>
 </ul>
-</li>
 
  <img src= "https://imgur.com/RC2j28f.png" alt="Entity Display" width="48" height="78">Exibidor de Entidades</img>
 
