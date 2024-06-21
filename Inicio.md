@@ -4,6 +4,7 @@
 
 <h2 class="heading-element">Máquinas</h2>
 <h3 class="heading-element";style="#a83234";>Todas as máquinas necessitam de componente para trabalhar</h3>
+<h5 style="#fff";>Titulo na cor branca</h5>
  <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48">Gerador</img>
 
  <img src= "https://imgur.com/8aEwnHP.png" alt="Press" width="48" height="48">Prença</img>
