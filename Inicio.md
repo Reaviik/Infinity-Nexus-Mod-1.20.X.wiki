@@ -8,6 +8,7 @@
 <h5>Este gerador movido a combustível sólido de qualquer tipo gera FE/t baseado no componente instalado nele, indo de 30FE/t com o componente nível 1 e 270FE/t usando o Componente Ancestral (nível 9), Basicamente cada nível aumenta 30FR/t</h5>
 
  <img src= "https://imgur.com/8aEwnHP.png" alt="Press" width="48" height="48">Prença</img>
+<h5>Uma prensa simples que usa um molde <img src= "https://i.imgur.com/mhxNfeC.png" alt="Molde de Fio" width="48" height="48"><img src= "https://i.imgur.com/TOKCqDq.png" alt="Molde de Parafuso" width="48" height="48"><img src= "https://i.imgur.com/s92FPqU.png" alt="Molde de Vareta" width="48" height="48"><img src= "https://i.imgur.com/ycLe7FC.png" alt="Molde de Placa" width="48" height="48">para de ouro para prensar recursos.</h5>
 
  <img src= "https://imgur.com/dUDtCBh.png" alt="Squeezer" width="48" height="48">Espremedor</img>
 
