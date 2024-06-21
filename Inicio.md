@@ -3,6 +3,7 @@
 ///////////////////////////--  EM CONSTRUÇÃO  --////////////////////////////
 
 <h2 class="heading-element">Máquinas</h2>
+<h1 style="color:blue;">A Blue Heading</h1>
 <h3 style="color:#a83234";>Todas as máquinas necessitam de componente para trabalhar</h3>
  <img src= "https://imgur.com/JawGhIY.png" alt="Generator" width="48" height="48">Gerador</img>
 
